@@ -15,15 +15,16 @@ export default function About() {
             <h2>About Me</h2>
 
             <p>
-              Skilled Frontend Developer with 1+ year of experience building
-              responsive, high-performance web applications using React.js, Next Js,
-              JavaScript (ES6+), HTML5, CSS3, and Tailwind CSS.
+              Front-End Developer with approximately 2 years of experience building
+              responsive, component-driven web applications using React.js, Next.js,
+              Angular, JavaScript and TypeScript.
             </p>
 
             <p>
-              Experienced in API integration, reusable component architecture,
-              and performance optimization. Passionate about delivering clean,
-              scalable, and user-centric solutions.
+              Experienced in reusable UI components, API-driven interfaces, translating
+              UI/UX designs into responsive layouts, and performance optimization,
+              including a 25% improvement in initial page rendering time. I hold a
+              Master of Computer Applications (MCA).
             </p>
           </div>
 

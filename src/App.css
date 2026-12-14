@@ -10,13 +10,24 @@ html {
     position: relative;
     z-index: 2;
     width: 100%;
-    margin-top: 100vh;;
-    border-top-left-radius: 40px;
-    border-top-right-radius: 40px;
+    margin-top: 100vh;
+    margin-top: 100svh;
+    background: var(--bg, #fbfcfa);
+    border-radius: 40px 40px 0 0;
+    overflow: clip;
+    box-shadow: 0 -16px 40px rgb(0 0 0 / 0.12);
 }
 
 @media (max-width: 1024px) {
-  .scroll-section {
-    margin-top: calc(100vh - 60px); 
-  }
+    .scroll-section {
+        margin-top: calc(100vh - 60px);
+        margin-top: calc(100svh - 60px);
+        border-radius: 28px 28px 0 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }

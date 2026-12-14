@@ -1,140 +1,103 @@
 .education-section {
-    background-color: white;
+  width: min(1120px, 100% - 40px);
+  margin: auto;
+  padding: 96px 0;
+  color: var(--ink, #10261f);
 }
 
-.edu-header {
-    text-align: center;
-    padding: 40px 0;
-    background: #f9f7f7;
+.edu-title {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-bottom: 48px;
 }
 
-.edu-header h1 {
-    font-size: 36px;
-    letter-spacing: 4px;
+.edu-list {
+  list-style: none;
+  padding: 0;
 }
 
-.edu-timeline {
-    position: relative;
-    width: 90%;
-    max-width: 1100px;
-    margin: auto;
-    padding-top: 20px;
-    padding-bottom: 20px;
+.edu-item,
+.edu-certs {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
 }
 
-.edu-timeline::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 0;
-    width: 1px;
-    height: 100%;
-    background: #ddd;
+.edu-item + .edu-item {
+  margin-top: 24px;
 }
 
-.edu-item {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 80px;
-    position: relative;
+.education-section .year {
+  padding-top: 28px;
+  color: var(--accent, #0b6b4f);
+  font-weight: 600;
 }
 
-.edu-item.reverse {
-    flex-direction: row-reverse;
+.edu-card {
+  background: var(--card, #fff);
+  border: 1px solid var(--line, #dbe5df);
+  border-radius: 24px;
+  padding: 28px;
 }
 
-.edu-left,
-.edu-right {
-    width: 45%;
+.edu-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
 }
 
-.edu-number {
-    font-size: 80px;
-    color: #ddd;
-    font-weight: 600;
+.edu-card svg {
+  flex-shrink: 0;
+  color: var(--accent, #0b6b4f);
 }
 
-.edu-right {
-    background: #f9f7f7;
-    padding: 30px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+.edu-card p {
+  color: var(--mute, #4f655d);
 }
 
-.edu-icon {
-    background: black;
-    color: white;
-    width: 35px;
-    height: 35px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 15px;
+.edu-certs {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line, #dbe5df);
 }
 
-.edu-right h3 {
-    font-size: 18px;
-    letter-spacing: 2px;
+.edu-certs h3 {
+  font-size: 1.3rem;
 }
 
-.institution {
-    font-weight: 600;
-    margin: 5px 0 10px;
+.edu-certs ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
 }
 
-.desc {
-    color: #666;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-.year {
-    display: block;
-    margin-top: 15px;
-    font-size: 12px;
-    color: #888;
+.edu-certs li {
+  border: 1px solid var(--line, #dbe5df);
+  border-radius: 99px;
+  padding: 8px 16px;
 }
 
 @media (max-width: 768px) {
+  .education-section {
+    padding: 56px 0;
+  }
 
-    .edu-timeline::before {
-        left: 20px;
-    }
+  .edu-item,
+  .edu-certs {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 
-    .edu-item {
-        flex-direction: column;
-        align-items: flex-start;
-        margin-bottom: 40px;
-    }
+  .education-section .year {
+    padding-top: 0;
+  }
 
-    .edu-item.reverse {
-        flex-direction: column;
-        /* 🔥 override reverse */
-    }
-
-    .edu-left,
-    .edu-right {
-        width: 100%;
-    }
-
-    .edu-number {
-        font-size: 40px;
-        margin-bottom: 10px;
-    }
-
-    .edu-header h1 {
-        font-size: large;
-        letter-spacing: 4px;
-    }
-
-    .edu-right h3 {
-    font-size: medium;
-    letter-spacing: 2px;
-}
-.institution {
-    font-weight: 400;
-    font-size: medium;
-    margin: 5px 0 10px;
-}
-
-
+  .edu-card {
+    padding: 20px;
+  }
 }

@@ -1,131 +1,90 @@
 .experience-section {
-  background-color: white;
-
+  width: min(1120px, 100% - 40px);
+  margin: auto;
+  padding: 96px 0;
+  color: var(--ink, #10261f);
 }
 
-.exp-header {
-  text-align: center;
-  padding: 40px 0;
-  background: #f9f7f7;
-
-}
-
-.exp-header h1 {
-  font-size: 36px;
-  letter-spacing: 4px;
+.exp-title {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-bottom: 48px;
 }
 
 .exp-timeline {
-  position: relative;
-  width: 90%;
-  max-width: 1100px;
-  margin: auto;
-  padding-top: 20px;
-  padding-bottom: 20px;
-}
-
-.exp-timeline::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 0;
-  width: 1px;
-  height: 100%;
-  background: #ddd;
+  list-style: none;
+  padding: 0;
 }
 
 .exp-item {
-  display: flex;
-  justify-content: space-between;
-  position: relative;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
 }
 
-.exp-item.reverse {
-  flex-direction: row-reverse;
+.exp-item + .exp-item {
+  margin-top: 24px;
 }
 
-.exp-left,
-.exp-right {
-  width: 45%;
-}
-
-.exp-number {
-  font-size: 80px;
-  color: #ddd;
-  font-weight: 600;
-}
-
-.exp-right {
-  background: #f9f7f7;
-  padding: 30px;
-  position: relative;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-}
-
-.exp-icon {
-  background: black;
-  color: white;
-  width: 35px;
-  height: 35px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 15px;
-}
-
-.exp-right h3 {
-  font-size: 18px;
-  letter-spacing: 2px;
-}
-
-.company {
-  font-weight: 600;
-  margin: 5px 0 10px;
-}
-
-.desc {
-  color: #666;
-  font-size: 14px;
-  line-height: 1.6;
+.exp-meta {
+  padding-top: 28px;
 }
 
 .year {
-  display: block;
-  margin-top: 15px;
-  font-size: 12px;
-  color: #888;
+  color: var(--accent, #0b6b4f);
+  font-weight: 600;
 }
 
-/* Mobile */
+.company {
+  color: var(--mute, #4f655d);
+}
+
+.exp-card {
+  background: var(--card, #fff);
+  border: 1px solid var(--line, #dbe5df);
+  border-radius: 24px;
+  padding: 28px;
+}
+
+.exp-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+
+.exp-card h3 svg {
+  flex-shrink: 0;
+  color: var(--accent, #0b6b4f);
+}
+
+.exp-card ul {
+  padding-left: 18px;
+  color: var(--mute, #4f655d);
+  line-height: 1.7;
+}
+
+.exp-card ul li + li {
+  margin-top: 8px;
+}
+
 @media (max-width: 768px) {
-  .exp-timeline::before {
-    left: 20px;
+  .experience-section {
+    padding: 56px 0;
   }
 
   .exp-item {
-    flex-direction: column;
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 
-  .exp-item.reverse {
-    flex-direction: column;
+  .exp-meta {
+    padding-top: 0;
   }
 
-  .exp-left,
-  .exp-right {
-    width: 100%;
-  }
-
-  .exp-number {
-    font-size: 40px;
-    margin-bottom: 10px;
-  }
-
-  .exp-header h1 {
-    font-size: large;
-  }
-
-  .company {
-    font-weight: 400;
-    margin: 5px 0 10px;
+  .exp-card {
+    padding: 20px;
   }
 }

@@ -1,5 +1,5 @@
 import './roles.css'
-import { Monitor, Code2, Palette } from "lucide-react";
+import { Monitor, Code2, Blocks, Palette } from "lucide-react";
 
 export default function Roles() {
   return (
@@ -12,6 +12,11 @@ export default function Roles() {
       <div className="role-item">
         <Code2 size={20} />
         <span>React & Next.js Developer</span>
+      </div>
+
+      <div className="role-item">
+        <Blocks size={20} />
+        <span>Angular Developer</span>
       </div>
 
       <div className="role-item">

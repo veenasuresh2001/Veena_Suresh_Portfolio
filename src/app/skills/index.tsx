@@ -1,68 +1,51 @@
 import './skills.css'
 
+const categories = [
+    {
+        title: "Frontend",
+        skills: ["React.js", "Next.js", "Angular", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "ShadCN UI", "Responsive Design"],
+    },
+    {
+        title: "Data & State",
+        skills: ["REST APIs", "TanStack Query", "Zustand", "RxJS", "JWT Authentication", "React Hook Form", "Zod"],
+    },
+    {
+        title: "Backend",
+        skills: ["Node.js", "Express.js", "MongoDB", "SQL"],
+    },
+    {
+        title: "Tools & Cloud",
+        skills: ["Git & GitHub", "GitHub Actions", "Webpack", "Turborepo", "npm", "pnpm", "Postman", "AWS S3", "AWS Amplify"],
+    },
+];
+
+const moreSkills = [
+    "Creative Thinking", "Problem Solving", "Communication Skills", "Team Collaboration", "Time Management",
+    "Adaptability", "Attention to Detail", "UI/UX Sensibility", "Analytical Thinking", "Quick Learner",
+];
+
 export default function Skills() {
     return (
         <div className="skills-section" id='skills'>
-
-            <div className="skills-header">
-                <h1>SKILLS</h1>
-            </div>
+            <h2 className="skills-title">Skills</h2>
 
             <div className="skills-container">
-
-                <div className="skill-category">
-                    <h3>Frontend</h3>
-                    <div className="skill-tags">
-                        <span>React.js</span>
-                        <span>Next.js</span>
-                        <span>JavaScript (ES6+)</span>
-                        <span>TypeScript</span>
-                        <span>Tailwind CSS</span>
-                        <span>ShadCN UI</span>
+                {categories.map((category) => (
+                    <div className="skill-category" key={category.title}>
+                        <h3>{category.title}</h3>
+                        <ul className="skill-tags">
+                            {category.skills.map((skill) => <li key={skill}>{skill}</li>)}
+                        </ul>
                     </div>
-                </div>
-
-                <div className="skill-category">
-                    <h3>Backend</h3>
-                    <div className="skill-tags">
-                        <span>Node.js</span>
-                        <span>Express.js</span>
-                        <span>MongoDB</span>
-                        <span>MySQL</span>
-                        <span>JWT Authentication</span>
-                    </div>
-                </div>
-
-                <div className="skill-category">
-                    <h3>Tools & Others</h3>
-                    <div className="skill-tags">
-                        <span>Git & GitHub</span>
-                        <span>REST API Integration</span>
-                        <span>Turborepo</span>
-                        <span>React Hook Form</span>
-                        <span>Zod</span>
-                    </div>
-                </div>
-
+                ))}
             </div>
 
             <div className="more-skills">
-                <h4>MORE SKILLS</h4>
-
-                <div className="skill-tags">
-                    <span>Creative Thinking</span>
-                    <span>Problem Solving</span>
-                    <span>Communication Skills</span>
-                    <span>Team Collaboration</span>
-                    <span>Time Management</span>
-                    <span>Adaptability</span>
-                    <span>Attention to Detail</span>
-                    <span>UI/UX Sensibility</span>
-                    <span>Analytical Thinking</span>
-                    <span>Quick Learner</span>
-                </div>
+                <h3>More skills</h3>
+                <ul className="skill-tags">
+                    {moreSkills.map((skill) => <li key={skill}>{skill}</li>)}
+                </ul>
             </div>
-
         </div>
     )
 }
